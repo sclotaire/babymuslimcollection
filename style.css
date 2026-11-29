@@ -1,0 +1,71 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    color: #1e293b;
+    background: #f8fafc;
+  }
+  
+  .site-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  
+  .site-header h1 {
+    margin: 0 0 0.4rem;
+  }
+  
+  .site-header p {
+    margin: 0;
+    color: #475569;
+  }
+  
+  .catalog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.25rem;
+  }
+  
+  .book-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+  
+  .book-card h2 {
+    margin: 0 0 0.35rem;
+    font-size: 1.2rem;
+  }
+  
+  .details {
+    margin: 0;
+    color: #64748b;
+    font-size: 0.95rem;
+  }
+  
+  .price {
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin: 0.85rem 0 1rem;
+  }
+  
+  .buy-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #0f172a;
+    color: #ffffff;
+    padding: 0.6rem 1.05rem;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+  
+  .buy-btn:hover {
+    background: #334155;
+  }
